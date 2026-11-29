@@ -1,0 +1,24 @@
+[
+ {
+  "id": "btc",
+  "title": "Bitcoin, 1 year, with levels Ben names",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 53000,
+    "label": "Realized price ~53K",
+    "kind": "target"
+   },
+   {
+    "price": 55000,
+    "label": "~55K low area",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "BTC made its lower low and sits above the ~$53K realized price Ben says history says it can visit."
+ }
+]

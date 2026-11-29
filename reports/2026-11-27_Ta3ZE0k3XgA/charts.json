@@ -1,0 +1,46 @@
+[
+ {
+  "id": "btc",
+  "title": "Bitcoin, 1 year",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 59000,
+    "label": "~59K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 55000,
+    "label": "~55K low",
+    "kind": "support"
+   },
+   {
+    "price": 53000,
+    "label": "Realized ~53K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "BTC down ~56% from its peak, still above the realized price."
+ },
+ {
+  "id": "silver",
+  "title": "Silver, 1 year",
+  "symbol": "SI=F",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 55,
+    "label": "~55 mid-Oct",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Silver keeps making lower lows; he says metals bottom before BTC."
+ }
+]

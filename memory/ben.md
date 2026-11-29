@@ -11,6 +11,13 @@ as of each video date, not facts. Updated after every analysed video.
 - **2026-11-20 (Bitcoin Drops Below $60k):** BTC ~60K then <60K; Q4 midterm dump is "normal"; five base rates (Q4 midterm, shutdown, first hike, Sept hike, realized price) all point down; on-chain risk ~0.175, MVRV-Z not <0 (reading garbled); 30-40K "within historical norms" (not a call); metals must bottom first.
 - **2026-11-21 (Bitcoin: The Lower Low, Arabic-translated transcript):** BTC ~55K, lower low made; realized ~54K close, balance ~37.3K; on-chain risk 0.149; bottom within ~7 weeks (to mid-Jan), logically ~2 weeks / Dec FOMC; day 66 after first hike (2022 low day 49, 2018 ~day 80); no panic selling, DCA; reset positive for 2027; admits Q3 rally height was underestimated (expected mid-late 70s, got 80s).
 
+- **2026-11-24 (Weight of History):** lower low in Q4 midterm is normal; low may not be in; realized ~$53K, on-chain risk 0.165, whale score ~0.1 (vs 0.4-0.5 Feb, ~0.2 summer), social interest very low; metals should bottom first; 4-8 week window, if no new low by early 2027 bears turn bulls; DCA.
+- **2026-11-25 (Realized Price, Arabic):** BTC ~58K, realized ~53.2K expected to matter 'very soon'; balance price only if realized breaks; silver ~38.
+- **2026-11-26 (Stocks Q4 Reckoning + Thanksgiving, Arabic):** S&P ~7,000 (~12% down), 2018 near-clone, 20% = ~6,000, grind to Dec FOMC possible; BTC Thanksgiving: normal weakness, no sustained recovery before 2027 (drawdown -28.4% vs -52.6% 2018, -53% 2014).
+- **2026-11-27 (BTC Dubious Speculation, Arabic):** BTC ~59K, day 72 after Sept hike vs avg low day 80-81 (~mid Dec); -56% drawdown vs -94/-87/-84/-77% history (big step, so doubts low is in); bear ~59 weeks (2014 ~59); window 4-7 weeks, before mid-Jan.
+- **2026-11-28 (ETH Dubious Speculation, Arabic):** ETH/BTC topped Aug; ETH weak 4-6 more weeks; ETH/BTC bounce mid-late Dec to early 2027 then lower; ETH drawdown ~66-69%; 2018 lower low vs 2022 higher low; BTC safer.
+- **2026-11-29 (Gold Dubious Speculation):** gold ~3,600, -38% (1970s -49%, 2008 -33%), below monthly bull support band; headwinds inflation, hike pricing (9 Dec, 27 Jan, 28 Apr), DXY 104 -> 105-106; leans to gold ATH before end of decade via policy response; could hit ~3,000.
+
 ## Earlier videos (analysed after the 18 Nov one, chronological)
 - 2026-11-03 Midterms and Markets: regime stats; worst S&P combo = Rep president + Dem Congress (12m avg ~4%); 2018 parallel; BTC Trump-2/Biden-like path means rise from 2027.
 - 2026-11-05 Stock Market Faces Reality: three 2018 parallels (hawkish Fed ~75% Dec hike odds, tariffs, tech/AI regulation) + Iran war; Nasdaq -4% testing July low; "if Nasdaq can, BTC can".
@@ -18,6 +25,13 @@ as of each video date, not facts. Updated after every analysed video.
 - 2026-11-14 Capitulation Spiral: BTC <66K and below 200WMA; 2015/2020 fake-out analogue; low ~day 94 after first hike (~mid-Dec), day 59 at recording; whales absent; BTC -32% vs S&P, -16.5% vs gold, -48% vs energy YTD.
 
 ## Predictions log
+| 2026-11-27 BTC Dubious | BTC | One more leg down likely (after possible bounce); avg 32% below Sept hike point, now ~22% | none | before ~mid Jan; avg low day 80-81 (~mid Dec) | if not within ~2 months, unlikely for 8-10 months | open | BTC ~59K 27 Nov |
+| 2026-11-28 ETH | ETH/BTC | Bounce mid-late Dec to early 2027, then lower | none | Dec 2026-early 2027 | tightening | open | |
+| 2026-11-28 ETH | ETH | Weakness 4-6 more weeks; -75% from peak would sit near Nov 2022 low | none | to ~Jan | 2018 lower low or 2022 higher low | open | |
+| 2026-11-29 Gold | DXY | 105-106 | 105-106 | into 2027 | hikes priced | open | DXY ~104 |
+| 2026-11-29 Gold | Gold | Possible fall to ~3,000; leans to new ATH before end of decade after policy response | 3,000 / ATH | by 2030 | equities crash -> inflationary response | open | gold ~3,600 |
+| 2026-11-26 Stocks | S&P | 10-20% drop range; grind to Dec FOMC possible | ~6,000 at -20% | to Dec | | open | S&P ~7,000 |
+| 2026-11-25 Realized Price | BTC | Goes to/below realized ~53K | ~53.2K | 'very soon' | | open | BTC ~58K |
 | 2026-11-19 Anthropic IPO | Anthropic stock, Nasdaq | Launch surge then pullback within ~2 weeks; Nasdaq cools around Dec FOMC (2018 low was ~25 Dec) | no price; ~50% typical IPO drop | Dec 2026 | odds favour, not certain; no surge = rethink | open | no price check available |
 | 2026-11-19 Anthropic IPO | BTC | Possible bounce to ~21 Nov, local low ~9 Dec FOMC (maybe lower low) | no price | 9 Dec | analogue to SpaceX IPO | open | consistent with 14/18 Nov |
 | 2026-11-19 | OpenAI IPO | Likely in 2027 | none | 2027 | timing unknown | open | |
@@ -51,7 +65,10 @@ as of each video date, not facts. Updated after every analysed video.
 | BTC | ~37.7K | balance price | 2026-11-18 | 2026-11-18 | 2018-19 analogue (add a zero) |
 | BTC/gold | ~10 | ratio low | 2026-11-18 | 2026-11-18 | maps to ~37.8K at gold 3,783 |
 | Stablecoin mkt cap | 305B -> 293B | broken support | 2026-11-18 | 2026-11-18 | liquidity leaving |
-| DXY | 103, 105-106 | targets | 2026-11-18 | 2026-11-18 | peak hawkishness at 105-106 |
+| BTC | ~53K (53.2K) | realized price | 2026-11-18 | 2026-11-27 | all past lows below it |
+| Gold | 3,600 / ~3,000 | recording / possible low | 2026-11-29 | 2026-11-29 | -38% from high; below monthly support band |
+| S&P | ~7,000 / ~6,000 | recording / -20% | 2026-11-26 | 2026-11-26 | 2018 analogue |
+| DXY | 103, 105-106 | targets | 2026-11-18 | 2026-11-29 | peak hawkishness at 105-106 |
 
 ## Indicators he follows
 | Indicator | Last stated reading (date) | What would change his view |
@@ -64,7 +81,10 @@ as of each video date, not facts. Updated after every analysed video.
 | Stablecoin market cap | ~293B, below Feb/Jul lows (2026-11-18) | stabilisation/recovery |
 | BTC / USDT dominance | at Nov 2018 / Mar 2022-like level (2026-11-18) | drop to historic lows (overstated) |
 | BTC / gold | swept high, not low (2026-11-18) | low near ratio 10 |
-| DXY | ~104 (2026-11-18) | 105-106 = peak hawkishness |
+| Whale activity score | ~0.1 (2026-11-24; 0.4-0.5 Feb, ~0.2 summer, 7.8/0.8-0.9 past lows) | spike up |
+| Days since Sept hike | day 72 (2026-11-27); avg low day 80-81 | |
+| Gold risk metric / monthly RSI | ~0.4; RSI hit 95, no bearish divergence yet (2026-11-29) | lower RSI high |
+| DXY | ~104 (2026-11-18, 2026-11-29) | 105-106 = peak hawkishness |
 
 ## Recurring themes
 - Big IPOs (SpaceX, Anthropic, later OpenAI): surge, then ~50% drop, drain liquidity from crypto; 21st of month has marked BTC local tops since July 2026.
@@ -74,7 +94,11 @@ as of each video date, not facts. Updated after every analysed video.
 - 2018 and 2022 analogues; first-hike seasonality; hawkish dollar drains liquidity.
 - On-chain metrics must reset before a bull market starts ("bull's dilemma"; "altcoiner's dilemma").
 
+- Q4 midterm 'lower low' is normal; bear-market rallies are sharp; narratives follow price; over-fitted models and TA patterns (RSI divergence, H&S) dismissed; BTC bottoms after metals.
+
 ## Changes of view
 - 2026-11-14: more specific on timing than 5 Nov (low ~mid-Dec, day 94 after first hike); 2026-11-03 was neutral/statistical, 2026-11-05 turned bearish on 2018 parallels.
 - 2026-11-19: adds IPO-cycle timing to the mid-Dec low view (9 Dec FOMC); no change of direction.
 - 2026-11-20/21: bottom window now explicit (~7 weeks, maybe 2 weeks); tone shifts to "don't panic sell, DCA, reset is bullish for 2027"; adds hike-day count (day 66). Admits underestimating Q3 rally height.
+- 2026-11-24..29: low-date estimate drifted from day ~94 (14 Nov) to day 80-81 (27 Nov), i.e. ~mid-Dec; window 4-8 weeks, before mid-Jan; more constructive on end of bear (bears turn bulls 2027), still not calling the low in. First ETH view (28 Nov) and gold view (29 Nov: near-term bearish, medium-term bullish).
+- Note: 25-28 Nov transcripts are Arabic machine translations; some numbers garbled.

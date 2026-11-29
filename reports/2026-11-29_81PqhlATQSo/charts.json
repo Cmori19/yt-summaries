@@ -1,0 +1,48 @@
+[
+ {
+  "id": "gold",
+  "title": "Gold, 10 years (weekly)",
+  "symbol": "GC=F",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 3600,
+    "label": "~3,600 at recording",
+    "kind": "level"
+   },
+   {
+    "price": 3000,
+    "label": "~3,000 possible low",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Gold ~38% below its high; Ben compares with -49% (1970s) and -33% (2008)."
+ },
+ {
+  "id": "dxy",
+  "title": "US Dollar Index, 2 years",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 104,
+    "label": "~104 now",
+    "kind": "level"
+   },
+   {
+    "price": 105,
+    "label": "Target 105-106",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Dollar strength is gold's main headwind in his view."
+ }
+]

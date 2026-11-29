@@ -1,0 +1,52 @@
+[
+ {
+  "id": "spx",
+  "title": "S&P 500, 1 year",
+  "symbol": "^GSPC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 7000,
+    "label": "~7,000 at recording",
+    "kind": "level"
+   },
+   {
+    "price": 6000,
+    "label": "~6,000 (-20%)",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "S&P ~12% down; a 2018-size 20% drop would be ~6,000."
+ },
+ {
+  "id": "ixic",
+  "title": "Nasdaq Composite, 2 years",
+  "symbol": "^IXIC",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Nasdaq mirrors 2018 (-23-24%); rallies of 5-10% inside the decline."
+ },
+ {
+  "id": "dxy",
+  "title": "US Dollar Index, 2 years",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 105,
+    "label": "Target 105-106",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "His dollar target of 105-106 is tied to when metals might strengthen."
+ }
+]

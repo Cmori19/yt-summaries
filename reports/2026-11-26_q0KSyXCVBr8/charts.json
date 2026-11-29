@@ -1,0 +1,13 @@
+[
+ {
+  "id": "btc",
+  "title": "Bitcoin, 6 months",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "BTC into Thanksgiving: what he says is normal for midterm years."
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "id": "btc",
+  "title": "Bitcoin, 6 months, with realized price",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 58000,
+    "label": "~58K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 53200,
+    "label": "Realized price ~53.2K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "BTC ~9% above the realized price Ben expects to matter soon."
+ },
+ {
+  "id": "silver",
+  "title": "Silver, 1 year",
+  "symbol": "SI=F",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 38,
+    "label": "~$38 at recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Silver (~$38 vs ~$120 peak) is the metal he says must bottom before BTC."
+ }
+]
