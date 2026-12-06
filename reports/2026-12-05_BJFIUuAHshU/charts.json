@@ -1,0 +1,51 @@
+[
+ {
+  "id": "eth",
+  "title": "ETH weekly, 5 years",
+  "symbol": "ETH-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 1500,
+    "label": "1,400-1,500 broken support",
+    "kind": "support"
+   },
+   {
+    "price": 1300,
+    "label": "~1,300 low",
+    "kind": "level"
+   },
+   {
+    "price": 1000,
+    "label": "~1,000 target",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "ETH broke multi-year support; Ben sees ~1,000 as the next area."
+ },
+ {
+  "id": "ethbtc",
+  "title": "ETH / BTC weekly",
+  "symbol": "ETH-USD/BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Alt/BTC pairs have recently risen; Ben expects those gains to be given back."
+ },
+ {
+  "id": "sol",
+  "title": "SOL weekly, 5 years",
+  "symbol": "SOL-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Ben says SOL has been slowly devalued but is not below 2022 lows."
+ }
+]

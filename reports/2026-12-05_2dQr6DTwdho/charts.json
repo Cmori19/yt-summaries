@@ -1,0 +1,31 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 41000,
+    "label": "~41K low",
+    "kind": "level"
+   },
+   {
+    "price": 52870,
+    "label": "Realized price ~52.9K",
+    "kind": "resistance"
+   },
+   {
+    "price": 36450,
+    "label": "Balance price ~36.5K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "BTC reached ~41K on a record-volume week, per Ben."
+ }
+]

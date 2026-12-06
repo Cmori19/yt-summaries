@@ -1,0 +1,21 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 36450,
+    "label": "Balance price <40K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "On-chain composite (0.082) is not on Yahoo; chart shows BTC."
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 47975,
+    "label": "New low 47,975",
+    "kind": "level"
+   },
+   {
+    "price": 52870,
+    "label": "Realized price ~52.9K",
+    "kind": "resistance"
+   },
+   {
+    "price": 36450,
+    "label": "Balance price ~36.45K",
+    "kind": "target"
+   },
+   {
+    "price": 38000,
+    "label": "~38K (silver-based)",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: BTC broke the Aug 2024 low and is capitulating; silver-based guess ~38K."
+ },
+ {
+  "id": "btc_gold",
+  "title": "BTC / Gold ratio",
+  "symbol": "BTC-USD/GC=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 10,
+    "label": "Ratio 10",
+    "kind": "target"
+   },
+   {
+    "price": 12.7,
+    "label": "12.7 at recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "BTC/gold at 12.7 vs 2022 low of 8.93; 29% more downside to the low in his words."
+ },
+ {
+  "id": "silver",
+  "title": "Silver futures, 5 years",
+  "symbol": "SI=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 38,
+    "label": "Low ~38",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Ben treats silver's ~38 low as the guide for BTC's low."
+ },
+ {
+  "id": "eth",
+  "title": "ETH, 5 years (weekly)",
+  "symbol": "ETH-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 1500,
+    "label": "1,500 support",
+    "kind": "support"
+   },
+   {
+    "price": 1000,
+    "label": "~1,000 next support",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben expects 1,500 to break if BTC goes to 40K."
+ },
+ {
+  "id": "dxy",
+  "title": "US Dollar Index, 2 years",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 105,
+    "label": "105",
+    "kind": "target"
+   },
+   {
+    "price": 106,
+    "label": "106 top",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben expects a local DXY top at 105-106 in 4-6 weeks."
+ },
+ {
+  "id": "ndx",
+  "title": "Nasdaq Composite, 1 year",
+  "symbol": "^IXIC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "2018 analogue: low before Thanksgiving, bounce, last drop."
+ }
+]

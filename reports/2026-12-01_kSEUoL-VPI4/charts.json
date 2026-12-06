@@ -1,0 +1,13 @@
+[
+ {
+  "id": "btcspx",
+  "title": "BTC / S&P 500 (monthly)",
+  "symbol": "BTC-USD/^GSPC",
+  "interval": "1mo",
+  "period": "5y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Ben says BTC/S&P fell 19.5% in 2025 and ~35.5% YTD in 2026 after +79% in 2024."
+ }
+]

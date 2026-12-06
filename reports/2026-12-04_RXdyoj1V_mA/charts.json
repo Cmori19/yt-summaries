@@ -1,0 +1,21 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 52870,
+    "label": "Realized ~52.9K",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Whale score (0.6) can't be charted from Yahoo; chart shows BTC against the 200-week MA."
+ }
+]

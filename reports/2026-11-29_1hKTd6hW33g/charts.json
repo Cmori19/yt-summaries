@@ -1,0 +1,29 @@
+[
+ {
+  "id": "dxy",
+  "title": "US Dollar Index, 2 years",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 104,
+    "label": "~104 at recording",
+    "kind": "level"
+   },
+   {
+    "price": 105,
+    "label": "105-107 zone low",
+    "kind": "target"
+   },
+   {
+    "price": 107,
+    "label": "zone high",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben expects DXY to push into 105-107 where he thinks hikes may end."
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "btc_realized",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 52870,
+    "label": "Realized price ~52.87K",
+    "kind": "level"
+   },
+   {
+    "price": 51500,
+    "label": "~51.5K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 37000,
+    "label": "Balance price ~37K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "BTC dropped below the realized price for the first time since Jan 2023."
+ },
+ {
+  "id": "silver",
+  "title": "Silver futures, 5 years",
+  "symbol": "SI=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 38,
+    "label": "~38 low",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: silver rallied ~500% and fell ~70% to ~38; BTC is following."
+ }
+]

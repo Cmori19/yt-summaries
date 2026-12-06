@@ -1,0 +1,113 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 60000,
+    "label": "60K support",
+    "kind": "support"
+   },
+   {
+    "price": 57700,
+    "label": "~57.7K weekly-close line",
+    "kind": "invalidation"
+   },
+   {
+    "price": 53000,
+    "label": "Realized price <53K",
+    "kind": "level"
+   },
+   {
+    "price": 37000,
+    "label": "Balance price ~37K",
+    "kind": "target"
+   },
+   {
+    "price": 30000,
+    "label": "30K low end of zone",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: weekly closes below ~57.7K could accelerate selling toward the 30-40K balance-price zone."
+ },
+ {
+  "id": "btc_gold",
+  "title": "BTC / Gold ratio",
+  "symbol": "BTC-USD/GC=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 10,
+    "label": "Ratio 10 (~36K at gold 3,600)",
+    "kind": "target"
+   },
+   {
+    "price": 16,
+    "label": "~16 at recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben thinks BTC/gold ratio of 9-10 marks the range low (~36K)."
+ },
+ {
+  "id": "dxy",
+  "title": "US Dollar Index, 2 years",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 105,
+    "label": "~105 at recording",
+    "kind": "level"
+   },
+   {
+    "price": 106,
+    "label": "Target 106",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "DXY near 106 may signal peak hawkishness."
+ },
+ {
+  "id": "ndx",
+  "title": "Nasdaq Composite, 1 year",
+  "symbol": "^IXIC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "2018 template: low before Thanksgiving, ~10% bounce, then a last drop; Ben sees 2026 repeating."
+ },
+ {
+  "id": "silver",
+  "title": "Silver futures, 5 years",
+  "symbol": "SI=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 38,
+    "label": "~38 low",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Ben says silver is showing BTC's path; its low was ~38."
+ }
+]

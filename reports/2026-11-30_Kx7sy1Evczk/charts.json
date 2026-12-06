@@ -1,0 +1,21 @@
+[
+ {
+  "id": "btc_w",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 54000,
+    "label": "Realized price ~53-54K",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "On-chain risk 0.15 and whale score 0.3 are the dashboard reads here; the chart shows price vs the 200-week MA."
+ }
+]

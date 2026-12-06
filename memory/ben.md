@@ -18,6 +18,8 @@ as of each video date, not facts. Updated after every analysed video.
 - **2026-11-28 (ETH Dubious Speculation, Arabic):** ETH/BTC topped Aug; ETH weak 4-6 more weeks; ETH/BTC bounce mid-late Dec to early 2027 then lower; ETH drawdown ~66-69%; 2018 lower low vs 2022 higher low; BTC safer.
 - **2026-11-29 (Gold Dubious Speculation):** gold ~3,600, -38% (1970s -49%, 2008 -33%), below monthly bull support band; headwinds inflation, hike pricing (9 Dec, 27 Jan, 28 Apr), DXY 104 -> 105-106; leans to gold ATH before end of decade via policy response; could hit ~3,000.
 
+- **2026-11-29..12-06 (new batch):** BTC fell ~60K (1 Dec) -> 48K (4 Dec live, low 47,975) -> ~41K (5 Dec); lost realized price (~52.9K) 4 Dec first time since Jan 2023. 3 Dec 'Blueprint for a Crash': final crash likely, zone 30-40K (balance ~37K, BTC/gold 10 ~36K), weekly close <~57.7K the trigger. 4 Dec live: 'base case = four-year cycle low within this capitulation', Q4 (mid-Dec) low, may go to Jan; opportunities over 4-6 weeks; 30-40K possible (silver-based ~38K). 5 Dec: 'likely a four-year cycle low', plan to enter 2027 as a bull; whale score 0.72, on-chain risk 0.08. 6 Dec: base case low in December 2026. Alts (5 Dec): final stage of reckoning, ETH ->~1,000, alt/BTC gains reversed. DXY target 105-107 (105 on 3 Dec). ETF flows are a headwind; thematic ETF launch = end of outperformance (QQQ 1999).
+
 ## Earlier videos (analysed after the 18 Nov one, chronological)
 - 2026-11-03 Midterms and Markets: regime stats; worst S&P combo = Rep president + Dem Congress (12m avg ~4%); 2018 parallel; BTC Trump-2/Biden-like path means rise from 2027.
 - 2026-11-05 Stock Market Faces Reality: three 2018 parallels (hawkish Fed ~75% Dec hike odds, tariffs, tech/AI regulation) + Iran war; Nasdaq -4% testing July low; "if Nasdaq can, BTC can".
@@ -25,6 +27,17 @@ as of each video date, not facts. Updated after every analysed video.
 - 2026-11-14 Capitulation Spiral: BTC <66K and below 200WMA; 2015/2020 fake-out analogue; low ~day 94 after first hike (~mid-Dec), day 59 at recording; whales absent; BTC -32% vs S&P, -16.5% vs gold, -48% vs energy YTD.
 
 ## Predictions log
+| 2026-12-04 Live | BTC | Four-year cycle low forms within this capitulation | 30-40K possible; ~38K via silver | mid-Dec, maybe Jan; 4-6 wks | no global recession | open | BTC low 47,975 4 Dec |
+| 2026-12-05 Volume | BTC | Low being made is 'likely' the cycle low; go into 2027 as bull | ~41K low seen | days to weeks | whale score toward 0.9 | open | BTC ~41K 5 Dec |
+| 2026-12-06 On-chain | BTC | Low in December 2026 | none | Dec 2026 | on-chain risk 0.082 | open | |
+| 2026-12-03 Blueprint | BTC | Final crash to balance zone | ~37K (30-40K) | Dec-Jan | weekly closes <57.7K | open (BTC ~41K 5 Dec) | |
+| 2026-12-04 Realized | BTC | Below realized price (~53K) | 53K | | | hit | BTC 51.5K 4 Dec |
+| 2026-12-04 Live | DXY | Local top 105-106 | 106 | 4-6 weeks | | open | DXY 105 3 Dec |
+| 2026-12-05 Alts | ETH | Breakdown to ~1,000; alt/BTC gains reversed | ~1,000 (880-1,100) | near term | BTC lower | open | ETH 1,300 5 Dec |
+| 2026-12-04 Live | ETH | Loses 1,500 if BTC ~40K | ~1,000 | | | open | ETH hit 1,300 5 Dec |
+| 2026-12-01 ETFs | BTC/S&P | 3rd underperforming year possible; maybe until 2028 | none | 2027-28 | | open | |
+| 2026-11-29 DXY | DXY | 105-107 | 105-107 | months | | open | ~105 3 Dec |
+| 2026-11-27 / 11-25 | BTC | One more leg down; realized ~53K | | | | hit (realized lost) | |
 | 2026-11-27 BTC Dubious | BTC | One more leg down likely (after possible bounce); avg 32% below Sept hike point, now ~22% | none | before ~mid Jan; avg low day 80-81 (~mid Dec) | if not within ~2 months, unlikely for 8-10 months | open | BTC ~59K 27 Nov |
 | 2026-11-28 ETH | ETH/BTC | Bounce mid-late Dec to early 2027, then lower | none | Dec 2026-early 2027 | tightening | open | |
 | 2026-11-28 ETH | ETH | Weakness 4-6 more weeks; -75% from peak would sit near Nov 2022 low | none | to ~Jan | 2018 lower low or 2022 higher low | open | |
@@ -58,6 +71,12 @@ as of each video date, not facts. Updated after every analysed video.
 ## Key levels
 | Asset | Level | Type | First mentioned | Last mentioned | Why it matters |
 |---|---|---|---|---|---|
+| BTC | 47,975 low (4 Dec), ~41K (5 Dec) | recording lows | 2026-12-04 | 2026-12-05 | below Aug 2024 low |
+| BTC | ~52.9K realized | lost 4 Dec | 2026-11-18 | 2026-12-04 | first time since Jan 2023 |
+| BTC | ~57.7K weekly close | trigger | 2026-12-03 | 2026-12-03 | acceleration line (pre-break) |
+| BTC | ~36.45K balance | target zone | 2026-11-18 | 2026-12-06 | 30-40K zone; BTC/gold 10 ~36-37K |
+| ETH | 1,500 / ~1,000 | support / target | 2026-12-04 | 2026-12-05 | broke to 1,300 |
+| Silver | ~38 low (46 on 4 Dec) | guide for BTC | 2026-12-03 | 2026-12-04 | |
 | BTC | 80K | bulls' target | 2026-11-18 | 2026-11-18 | exceeded briefly in Q3 |
 | BTC | 60K | bears' target / Feb and summer lows | 2026-11-18 | 2026-11-20 | lost 20 Nov |
 | BTC | ~55K | recording price | 2026-11-21 | 2026-11-21 | lower low; ~54K realized right below |
@@ -84,7 +103,14 @@ as of each video date, not facts. Updated after every analysed video.
 | Whale activity score | ~0.1 (2026-11-24; 0.4-0.5 Feb, ~0.2 summer, 7.8/0.8-0.9 past lows) | spike up |
 | Days since Sept hike | day 72 (2026-11-27); avg low day 80-81 | |
 | Gold risk metric / monthly RSI | ~0.4; RSI hit 95, no bearish divergence yet (2026-11-29) | lower RSI high |
-| DXY | ~104 (2026-11-18, 2026-11-29) | 105-106 = peak hawkishness |
+| DXY | 105 (2026-12-03) | 106 = peak hawkishness |
+| Whale activity score | 0.3 (30 Nov) -> 0.6 (4 Dec) -> 0.72 (5 Dec); lows ~0.9 | reaching ~0.9 with volume |
+| On-chain risk | 0.149 (3 Dec) -> ~0.105 (4 Dec) -> 0.082 (6 Dec); past bottoms 0.01-0.065 | |
+| Price risk model | 0.384 (3 Dec), ~0.31 (4 Dec); 0.2 ~35K | |
+| BTC/gold | 16 (3 Dec) -> 12.7 (4 Dec); 2022 low 8.93 | ratio 10 ~ 37K |
+| Weekly volume | already above Feb's (5 Dec) | |
+| Fear & greed | 6 (4 Dec); look for higher low with lower price low | |
+| ETF flows | -327M 27 Nov; holdings lower highs since Oct 2025 | stabilisation |
 
 ## Recurring themes
 - Big IPOs (SpaceX, Anthropic, later OpenAI): surge, then ~50% drop, drain liquidity from crypto; 21st of month has marked BTC local tops since July 2026.
@@ -102,3 +128,4 @@ as of each video date, not facts. Updated after every analysed video.
 - 2026-11-20/21: bottom window now explicit (~7 weeks, maybe 2 weeks); tone shifts to "don't panic sell, DCA, reset is bullish for 2027"; adds hike-day count (day 66). Admits underestimating Q3 rally height.
 - 2026-11-24..29: low-date estimate drifted from day ~94 (14 Nov) to day 80-81 (27 Nov), i.e. ~mid-Dec; window 4-8 weeks, before mid-Jan; more constructive on end of bear (bears turn bulls 2027), still not calling the low in. First ETH view (28 Nov) and gold view (29 Nov: near-term bearish, medium-term bullish).
 - Note: 25-28 Nov transcripts are Arabic machine translations; some numbers garbled.
+- 2026-12-03..06: tone moves from 'blueprint for a crash' (3 Dec) to 'start looking for opportunities' (4 Dec) to 'likely cycle low, plan to be a bull in 2027' (5 Dec); low timing now Dec 2026 (earlier: maybe Jan 2027). Whale/volume absence (old reason for caution) has reversed. Gold/silver still key leading indicator. Dec-6 transcripts: 29 Nov-2 Dec are partly Arabic machine translations.
