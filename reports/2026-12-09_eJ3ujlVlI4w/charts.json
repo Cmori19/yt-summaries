@@ -1,0 +1,50 @@
+[
+ {
+  "id": "spx_panel",
+  "title": "S&P 500 with the 7,000 support and 6,400 mentioned by panelists",
+  "symbol": "^GSPC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 7000,
+    "label": "7,000 support (Soloway)",
+    "kind": "support"
+   },
+   {
+    "price": 6400,
+    "label": "6,400 (Pizzino)",
+    "kind": "target"
+   },
+   {
+    "price": 8000,
+    "label": "8,000 (Soloway's old year-end target, dropped)",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Soloway: 7,000 support tested; Pizzino: closed under 7,000, 6,400 possible after first week of December."
+ },
+ {
+  "id": "gold_panel",
+  "title": "Gold with the 3,500 shelf (Soloway)",
+  "symbol": "GC=F",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 3500,
+    "label": "3,500 shelf",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Soloway bought gold and silver at 3,500, which he calls major technical support."
+ }
+]

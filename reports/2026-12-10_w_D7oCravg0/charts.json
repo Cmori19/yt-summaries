@@ -1,0 +1,31 @@
+[
+ {
+  "id": "btc_nfa",
+  "title": "BTC with the 63K slide level and the 55K Ben saw the night before",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 63000,
+    "label": "63K slide",
+    "kind": "level"
+   },
+   {
+    "price": 55000,
+    "label": "55K seen the night before",
+    "kind": "support"
+   },
+   {
+    "price": 57700,
+    "label": "Weekly trigger 57.7K",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: opening slide had BTC at 63K; the night before he saw BTC at 55K, still arguably a higher low."
+ }
+]

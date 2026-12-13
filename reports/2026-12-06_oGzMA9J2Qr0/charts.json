@@ -1,0 +1,31 @@
+[
+ {
+  "id": "btc_risk_levels",
+  "title": "BTC daily with risk-metric price zones",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 40000,
+    "label": "0.25 risk (~40K)",
+    "kind": "support"
+   },
+   {
+    "price": 36000,
+    "label": "0.2 risk (~36K)",
+    "kind": "target"
+   },
+   {
+    "price": 46000,
+    "label": "Recording price ~46K",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben says 0.25 risk ~ $40K (already visited) and 0.2 ~ $36K; he mentions ~$46K at recording."
+ }
+]

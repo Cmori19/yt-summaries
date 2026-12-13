@@ -1,0 +1,57 @@
+[
+ {
+  "id": "spx_t",
+  "title": "S&P 500 with the 10-12% drop he expected",
+  "symbol": "^GSPC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: expected 10-20% drop at year-end; already -12%; path mirrors 2018."
+ },
+ {
+  "id": "ndx_t",
+  "title": "Nasdaq: low before Thanksgiving, rally to ~3 Dec, then lower",
+  "symbol": "^IXIC",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: Nasdaq matches 2018 almost exactly: low before Thanksgiving, rally into 3 Dec, fall after."
+ },
+ {
+  "id": "dxy_t",
+  "title": "DXY at 105.5 heading to 106-107",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 105.5,
+    "label": "105.5 at recording",
+    "kind": "level"
+   },
+   {
+    "price": 106,
+    "label": "106 target",
+    "kind": "target"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: dollar at 105.5, 106 'connecting the dots' from late-2022 and early-2025 highs; matches 2018 and Trump first-term path."
+ }
+]

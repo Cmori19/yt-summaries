@@ -1,0 +1,72 @@
+[
+ {
+  "id": "btc_cycle",
+  "title": "BTC weekly: ATH 126K vs ~60K at recording",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 126000,
+    "label": "ATH ~126K",
+    "kind": "resistance"
+   },
+   {
+    "price": 60000,
+    "label": "~60K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 87000,
+    "label": "Late Sept ~87K",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: BTC ~60K is ~50% below the 126K peak vs 75-85% in prior cycles; 87K was late Sept."
+ },
+ {
+  "id": "spx_gold",
+  "title": "S&P 500 divided by gold",
+  "symbol": "^GSPC/GC=F",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 5.5,
+    "label": "Dot-com ratio ~5.5",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: dot-com peak ratio was ~5.5; now ~1.5-2, so the market is 'not the same' once measured in gold."
+ },
+ {
+  "id": "rsp_spx",
+  "title": "Equal-weight S&P (RSP) / S&P 500",
+  "symbol": "RSP/^GSPC",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: equal weight has bled to cap-weight since ChatGPT launched (Nov 2022)."
+ },
+ {
+  "id": "dxy",
+  "title": "US dollar index",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: DXY trending up this year, path similar to Trump's first term; headwind for risk assets."
+ }
+]

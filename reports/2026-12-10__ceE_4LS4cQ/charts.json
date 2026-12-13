@@ -1,0 +1,56 @@
+[
+ {
+  "id": "dxy_karsan",
+  "title": "DXY: trough 28 Jan (~95) to ~103",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 95,
+    "label": "28 Jan trough ~95",
+    "kind": "support"
+   },
+   {
+    "price": 103,
+    "label": "~103 at recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Karsan: dollar rose from ~95 (28 Jan low) to ~103 as a safe haven; ties it to Iran war and exorbitant-privilege defence."
+ },
+ {
+  "id": "tnx_karsan",
+  "title": "US 10-year yield",
+  "symbol": "^TNX",
+  "interval": "1d",
+  "period": "2y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 5.4,
+    "label": "~5.4% Oct high (Karsan)",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Karsan: 10-year reached ~5.4% in Oct as credit default swaps blew out; yields up from refinancing and hyperscaler debt."
+ },
+ {
+  "id": "spx_karsan",
+  "title": "S&P 500 (he calls 25-40% fall post-midterm)",
+  "symbol": "^GSPC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Karsan: -13% 'is not a crisis'; has called 25-40% in the S&P; expects about twice to three times as much decline to come."
+ }
+]

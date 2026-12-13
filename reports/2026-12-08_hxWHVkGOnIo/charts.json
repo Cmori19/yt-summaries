@@ -1,0 +1,55 @@
+[
+ {
+  "id": "btc_realized",
+  "title": "BTC weekly with realized and balance prices from the panel",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 54000,
+    "label": "Realized price ~54K",
+    "kind": "support"
+   },
+   {
+    "price": 40000,
+    "label": "Balance price just <40K",
+    "kind": "target"
+   },
+   {
+    "price": 57000,
+    "label": "57K recording",
+    "kind": "level"
+   },
+   {
+    "price": 87000,
+    "label": "87K Sept",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: realized ~54K, balance price a little below 40K; BTC ~57K at recording; zone between them plausible."
+ },
+ {
+  "id": "eth_1500",
+  "title": "ETH daily with the 1,500 June-low support",
+  "symbol": "ETH-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 1500,
+    "label": "June low 1,500 (Rastani)",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Alessio Rastani (panel): ETH had not confirmed BTC's break; 1,500 is the June-low support."
+ }
+]

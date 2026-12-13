@@ -1,0 +1,31 @@
+[
+ {
+  "id": "btc_dca",
+  "title": "BTC weekly (log) with his 2018 lows and 2021 selling zone",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 3100,
+    "label": "2018 final low ~3,100",
+    "kind": "support"
+   },
+   {
+    "price": 58000,
+    "label": "2021 sells ~58K",
+    "kind": "resistance"
+   },
+   {
+    "price": 47000,
+    "label": "Recording ~47K",
+    "kind": "level"
+   }
+  ],
+  "log": true,
+  "caption": "Ben cites the 2018 staircase of lows (5,200 / 4,000 / 3,400 / 3,200 / 3,100) and selling most BTC around 58K in 2021."
+ }
+]

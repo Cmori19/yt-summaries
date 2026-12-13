@@ -1,0 +1,36 @@
+[
+ {
+  "id": "btc_ta",
+  "title": "BTC with the 57K July low, 58K and ~52K realized zone",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 57000,
+    "label": "July low ~57K",
+    "kind": "support"
+   },
+   {
+    "price": 52500,
+    "label": "Realized ~52-53K",
+    "kind": "target"
+   },
+   {
+    "price": 48000,
+    "label": "48K (Tom)",
+    "kind": "target"
+   },
+   {
+    "price": 126000,
+    "label": "ATH 126K",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Panelists: BTC broke the ~57K July/June low on the day (20 Nov); realized price ~52-53K; Tom: even 48K would be a mild bear market."
+ }
+]

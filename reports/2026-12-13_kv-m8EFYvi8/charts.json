@@ -1,0 +1,36 @@
+[
+ {
+  "id": "btc_cardone",
+  "title": "BTC with Cardone's buy levels and 58K at the talk",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 85000,
+    "label": "85K buy",
+    "kind": "level"
+   },
+   {
+    "price": 72000,
+    "label": "72K buy",
+    "kind": "level"
+   },
+   {
+    "price": 60000,
+    "label": "60K buy",
+    "kind": "level"
+   },
+   {
+    "price": 58000,
+    "label": "~58K at talk",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Cardone: bought at 85K, 82K, 78K, 72K, 60K, all lower later; BTC ~58K at the talk."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "btc_dub",
+  "title": "BTC daily: recording ~47K, 5 Dec low, realized price",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 47000,
+    "label": "~47K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 53000,
+    "label": "Realized price ~53K",
+    "kind": "resistance"
+   },
+   {
+    "price": 40000,
+    "label": "~40-42K retest (Ben)",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: BTC ~47K; low formed 5 Dec after ~25% bounce; realized price now overhead; on-chain risk 0.084."
+ },
+ {
+  "id": "dxy_dub",
+  "title": "DXY approaching 106-107 (Trump first-term analogue)",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 106,
+    "label": "106",
+    "kind": "resistance"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: DXY 106-107 is where the dollar topped under Trump's first term in the analogous year; headwind for risk assets and metals."
+ },
+ {
+  "id": "spx_dub",
+  "title": "S&P 500 (-12%) vs 2018 analogue; 200-week MA held in 2018",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: S&P ~12% down and tracking 2018; in 2018 it found support at the 200-week MA."
+ },
+ {
+  "id": "ndx_dub",
+  "title": "Nasdaq (-20%) tracking 2018",
+  "symbol": "^IXIC",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: Nasdaq already -20% and rolling over again, like 2018."
+ },
+ {
+  "id": "silver_dub",
+  "title": "Silver rejected at the breakdown level",
+  "symbol": "SI=F",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: silver rallied then was rejected where it broke down; first attempts are often rejected; bearish for crypto in his view."
+ },
+ {
+  "id": "eth_dub",
+  "title": "ETH weekly: weekly-close support no longer holding",
+  "symbol": "ETH-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: ETH trading at lowest valuation in years; weekly closes that held as support are failing; either a fake-out or knocking on the door once too often."
+ }
+]
