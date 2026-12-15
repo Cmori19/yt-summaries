@@ -22,6 +22,8 @@ as of each video date, not facts. Updated after every analysed video.
 
 - **2026-12-06..13 (new batch):** ITC Miami conference (recorded Fri-Sat 20-21 Nov, published 7-13 Dec; only Ben's keynote 7 Dec, panel 8 Dec, NFA Live 10 Dec are him; 9/10/11/12/13 Dec panels are other speakers: Yusko/Soloway/Pizzino, Cem Karsan, TA panel, Cardone). Keynote (BTC ~59-60K then): 'tide' = liquidity/policy/AI/behaviour; global net liquidity 25T vs 30T in 2021; BTC dropped because rate cuts became hikes; pivot to bull historically Q4 midterm into Q1; long end may be topping; BTC dominance keeps rising; four-year cycle will break eventually but bet it hasn't. Panel: apathetic top -> fake-outs; bear ~58 wks; low 'next 4-7 weeks' between realized ~54K and balance <40K; scale in <0.2 on-chain risk, bottoms <0.1. NFA Live: recession + non-linear unemployment rise -> policy response is what ends BTC underperformance. 6 Dec 'Bottoming Process': on-chain 0.09 (low 0.079), whale score ~0.9 near low, price risk 0.3 (0.25 ~40K, 0.2 ~36K); selling in Dec of midterm year usually wrong. 7 Dec Dynamic DCA: buy more as risk falls, grey band, sell high (2020 plan); BTC 47K. 11 Dec Dubious Speculation (BTC ~47K, low 5 Dec then ~25% bounce): lows form first week of month (5 Nov, 6 Feb, 5 Jun, 5 Dec) with weakness lasting to month end -> weakness plausible to late Dec/early Jan; Nasdaq -20%, S&P -12% tracking 2018; DXY nearing 106-107; metals rejected; whale score fell to 0.486; on-chain risk 0.084; low best guess Q4 or early Q1; balance price 30-40K (caption says '3-4000') not deterministic. 12 Dec stocks: 2018 echo, expects 2-3 weeks more weakness then recovery early 2027; Dec FOMC SEP shows two 2027 hikes (2018 analogue: zero delivered); pre-election year usually most bullish unless recession scare.
 
+- **2026-12-15 (Bitcoin: Dubious Speculation, BTC ~47K):** still below realized price after rejected reclaim; history: stays below for months (2018 Nov-Apr, 2022 Aug-Jan, 2014-15 9-10 mo; only 2020 quick, needed stock crash + policy response). Now = 'longer version of 2019-20' (2.5 mo top-to-low vs 1 mo). Capitulation volume candle often not the low (2018 ~3 wks later, ~10% lower 3,456->3,128; 2022 2 wks later just below 15.5K; 2020 was the low). Stocks = main risk: S&P ~7,000 (-10%), Nasdaq -20%, carbon copy of 2018, 'worse 2018' (CPI 3.7%, Iran, global tariffs); S&P 200WMA ~17% lower (2018/2022 lows there); no Santa rally in 2018. ETH weekly closes below multi-year support -> slow drift down into year-end, BTC.D up; reclaim = pivot. On-chain risk 0.09, likely deeper into 0-0.1 over next month; cycle lows Nov-Jan. Balance price not deterministic, 'trending towards not going below'. DXY almost 106-107. DCA below 0.3 risk.
+
 ## Earlier videos (analysed after the 18 Nov one, chronological)
 - 2026-11-03 Midterms and Markets: regime stats; worst S&P combo = Rep president + Dem Congress (12m avg ~4%); 2018 parallel; BTC Trump-2/Biden-like path means rise from 2027.
 - 2026-11-05 Stock Market Faces Reality: three 2018 parallels (hawkish Fed ~75% Dec hike odds, tariffs, tech/AI regulation) + Iran war; Nasdaq -4% testing July low; "if Nasdaq can, BTC can".
@@ -29,6 +31,10 @@ as of each video date, not facts. Updated after every analysed video.
 - 2026-11-14 Capitulation Spiral: BTC <66K and below 200WMA; 2015/2020 fake-out analogue; low ~day 94 after first hike (~mid-Dec), day 59 at recording; whales absent; BTC -32% vs S&P, -16.5% vs gold, -48% vs energy YTD.
 
 ## Predictions log
+| 2026-12-15 Dubious | BTC | Stays below realized (~53K) for months unless 2020-style crash + policy response | <53K | months | stocks risk-off | open | BTC ~44.4-45.9K 15 Dec (CoinCodex/Fortune) |
+| 2026-12-15 Dubious | ETH/alts | Slow drift down into year-end; BTC.D up; pivot if ETH reclaims multi-year support | none | to end Dec | | open | ETH ~1,385 15 Dec (Fortune) |
+| 2026-12-15 Dubious | S&P | Risk of 2018-style drop to 200WMA (~17% below 7,000); not a call | ~5,800 | year-end | | open | S&P 6,984.6 15 Dec (-10.7% from record) |
+| 2026-12-15 Dubious | BTC on-chain risk | Deeper into 0-0.1 | from 0.09 | ~1 month | | open | |
 | 2026-12-11 Dubious | BTC | Weakness likely into end of year (possible bounce); retest 40-42K or lower; low Q4 or early Q1 | 40-42K or lower | late Dec-early Jan | stocks, dollar, metals weak | open | BTC ~47K 10 Dec (Kitco) |
 | 2026-12-11 Dubious | DXY | Local top 106-107 'for a while' | 106-107 | into Jan | Trump-first-term path | open | DXY 105.5 on 12 Dec |
 | 2026-12-12 Stocks | S&P/Nasdaq | Weakness 2-3 more weeks, renewed strength early 2027; 10-20% drop already -12% | 10-20% | Dec 2026 | 2018 analogue | open (partly hit) | |
@@ -81,6 +87,8 @@ as of each video date, not facts. Updated after every analysed video.
 ## Key levels
 | Asset | Level | Type | First mentioned | Last mentioned | Why it matters |
 |---|---|---|---|---|---|
+| S&P | 200-week MA ~17% below 7,000 | support | 2026-12-15 | 2026-12-15 | 2018/2022 lows |
+| ETH | multi-year support (unnamed) | broken | 2026-12-15 | 2026-12-15 | reclaim = pivot |
 | BTC | ~47K recording; 41K low 5 Dec; 40-42K retest | recording / retest | 2026-12-11 | 2026-12-11 | 25% bounce off 5 Dec low |
 | BTC | 0.25 risk ~40K, 0.2 ~36K, 0.3 ~ buy start | price risk levels | 2026-12-06 | 2026-12-06 | |
 | DXY | 105.5 (12 Dec) -> 106-107 | target | 2026-11-18 | 2026-12-12 | |
@@ -129,6 +137,7 @@ as of each video date, not facts. Updated after every analysed video.
 | MVRV Z | already below 0 (11 Dec); Puell still elevated | |
 | Global net liquidity | 25T vs 30T in 2021 (keynote) | cuts/policy response |
 | Price risk | ~0.3 (6-7 Dec); 0.25 ~40K | |
+| On-chain risk | 0.09 (15 Dec) | deeper into 0-0.1 expected |
 | ETF flows | -327M 27 Nov; holdings lower highs since Oct 2025 | stabilisation |
 
 ## Recurring themes
@@ -152,3 +161,4 @@ as of each video date, not facts. Updated after every analysed video.
 - Note: 25-28 Nov transcripts are Arabic machine translations; some numbers garbled.
 - 2026-12-03..06: tone moves from 'blueprint for a crash' (3 Dec) to 'start looking for opportunities' (4 Dec) to 'likely cycle low, plan to be a bull in 2027' (5 Dec); low timing now Dec 2026 (earlier: maybe Jan 2027). Whale/volume absence (old reason for caution) has reversed. Gold/silver still key leading indicator. Dec-6 transcripts: 29 Nov-2 Dec are partly Arabic machine translations.
 - 2026-12-11: softer than 5-6 Dec ('likely cycle low'): now 'low Q4 or early Q1', open to continued weakness and retest 40-42K; whale score back to 0.486. 2026-12-12: stock view tied to 2018 (2-3 weeks weakness then recovery early 2027). 2026-12-07 keynote: first time says four-year cycle will eventually break and diminishing returns may fail.
+- 2026-12-15: no change of direction vs 11 Dec; adds realized-price duration (months below) and 'longer 2019-20' framing; balance price less likely ('trending towards not going below'). Status check 15 Dec: BTC ~44-45K (intraday ~43.7K) approaching his 40-42K retest; S&P -10.7%.

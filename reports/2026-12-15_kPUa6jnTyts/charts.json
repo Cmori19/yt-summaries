@@ -1,0 +1,86 @@
+[
+ {
+  "id": "btc_d",
+  "title": "BTC daily: below realized price, retest zone and balance zone",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 53000,
+    "label": "Realized price ~53K (rejected)",
+    "kind": "resistance"
+   },
+   {
+    "price": 47000,
+    "label": "~47K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 41000,
+    "label": "~41K capitulation low (5 Dec)",
+    "kind": "support"
+   },
+   {
+    "price": 37000,
+    "label": "Balance price ~37K (not deterministic)",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: below realized price usually means months below it; 2018/2022 lows came 2-3 weeks after the high-volume candle, up to ~10% lower."
+ },
+ {
+  "id": "spx_w",
+  "title": "S&P 500 weekly vs 200-week MA (2018 and 2022 lows)",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 7000,
+    "label": "~7,000 at recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: S&P tracks 2018; in 2018 and 2022 it bottomed at the 200-week MA, now ~17% lower. Stock weakness is the main BTC risk."
+ },
+ {
+  "id": "dxy",
+  "title": "DXY approaching 106-107",
+  "symbol": "DX-Y.NYB",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 106,
+    "label": "106",
+    "kind": "resistance"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: dollar 'almost' at his 106-107 target, matching Trump's first-term local top."
+ },
+ {
+  "id": "eth_w",
+  "title": "ETH weekly: closes below multi-year support",
+  "symbol": "ETH-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: ETH (alt index) weekly closes below multi-year support \u2192 slow drift down into year-end unless reclaimed; BTC dominance up."
+ }
+]
