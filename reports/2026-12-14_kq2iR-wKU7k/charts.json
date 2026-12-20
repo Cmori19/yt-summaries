@@ -1,0 +1,137 @@
+[
+ {
+  "id": "gold",
+  "title": "Gold weekly vs his 3,000 and 2,200 averages",
+  "symbol": "GC=F",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 3000,
+    "label": "60-month MA ~3,000",
+    "kind": "target"
+   },
+   {
+    "price": 2200,
+    "label": "10-yr MA ~2,200",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: gold reverts toward long-term moving averages after a 2.2x-velocity blow-off."
+ },
+ {
+  "id": "copper",
+  "title": "Copper weekly",
+  "symbol": "HG=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 5.4,
+    "label": "5.4",
+    "kind": "support"
+   },
+   {
+    "price": 5.0,
+    "label": "5.0",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: copper breaking down; expects below 5.4, then below 5 (caption figures doubtful)."
+ },
+ {
+  "id": "silver",
+  "title": "Silver weekly",
+  "symbol": "SI=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 120,
+    "label": "~120 high",
+    "kind": "resistance"
+   },
+   {
+    "price": 40,
+    "label": "~40 now",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: silver -40% from its 'devil's metal' blow-off; leading indicator."
+ },
+ {
+  "id": "us5y",
+  "title": "US 5-year yield",
+  "symbol": "^FVX",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 5.02,
+    "label": "5.02% = highest since 1999",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: 5-year above 5% is the 'gift of 2026'; a year-end close above 5.02% would be a 1999 high."
+ },
+ {
+  "id": "crude",
+  "title": "WTI crude weekly",
+  "symbol": "CL=F",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 50,
+    "label": "marginal cost ~50",
+    "kind": "target"
+   },
+   {
+    "price": 40,
+    "label": "40",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: crude toward $40-50 in 2027 as Western hemisphere supply surges."
+ },
+ {
+  "id": "btc_mcg",
+  "title": "BTC weekly with 50-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 10000,
+    "label": "$10,000 (McGlone)",
+    "kind": "target"
+   },
+   {
+    "price": 100000,
+    "label": "100,000",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "McGlone: BTC 50-week MA heading lower; he thinks it can go back to $10,000."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "id": "btc_check",
+  "title": "BTC weekly with Check's cost-basis levels",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 53000,
+    "label": "Realized ~53K",
+    "kind": "support"
+   },
+   {
+    "price": 76000,
+    "label": "True market mean ~76K",
+    "kind": "resistance"
+   },
+   {
+    "price": 82000,
+    "label": "ETF cost ~82K",
+    "kind": "resistance"
+   },
+   {
+    "price": 58000,
+    "label": "58K July low",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Check: realized ~53K, true market mean 76K, ETF/treasury cost ~82K; capitulation base 58-66K."
+ }
+]

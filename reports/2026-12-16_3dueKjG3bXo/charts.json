@@ -1,0 +1,60 @@
+[
+ {
+  "id": "spx_levels",
+  "title": "S&P 500 weekly with panel levels",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 6300,
+    "label": "6,300 March low",
+    "kind": "support"
+   },
+   {
+    "price": 3800,
+    "label": "3,800",
+    "kind": "target"
+   },
+   {
+    "price": 3000,
+    "label": "3,000",
+    "kind": "target"
+   },
+   {
+    "price": 2600,
+    "label": "2,600",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Rastani: break of ~6,300 raises top odds to ~80%; big-bear targets 3,800/3,000/2,600."
+ },
+ {
+  "id": "btc_rastani",
+  "title": "BTC weekly with Rastani's 10-20K zone",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 20000,
+    "label": "20K",
+    "kind": "target"
+   },
+   {
+    "price": 10000,
+    "label": "10K",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Rastani: BTC could fall 80-90% from highs (10-20K) in a stock bear market before reaching a million."
+ }
+]

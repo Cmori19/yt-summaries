@@ -1,0 +1,87 @@
+[
+ {
+  "id": "btc_realized",
+  "title": "BTC weekly with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 47000,
+    "label": "~47K at recording",
+    "kind": "level"
+   },
+   {
+    "price": 53000,
+    "label": "Realized ~53K (prior videos)",
+    "kind": "resistance"
+   },
+   {
+    "price": 40000,
+    "label": "40K retest zone (prior video)",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "BTC below its realized price; Ben says such periods usually last months (2018, 2022, 2014)."
+ },
+ {
+  "id": "spx_200w",
+  "title": "S&P 500 weekly with 200-week MA",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 7000,
+    "label": "S&P ~7,000",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: 200WMA is ~17% below ~7,000; 2018 and 2022 midterm lows bottomed there."
+ },
+ {
+  "id": "dxy",
+  "title": "US dollar index (DXY) weekly",
+  "symbol": "DX-Y.NYB",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 106,
+    "label": "106-107 target",
+    "kind": "target"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben says DXY has reached his 106-107 year-long target, following the 2018 Trump-term path."
+ },
+ {
+  "id": "eth_btc",
+  "title": "ETH/BTC weekly",
+  "symbol": "ETH-USD/BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben: ETH weekly closes below multi-year support supports rising BTC dominance. (Dominance itself has no Yahoo series.)"
+ }
+]

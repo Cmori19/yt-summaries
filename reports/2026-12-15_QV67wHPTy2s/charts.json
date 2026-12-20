@@ -1,0 +1,21 @@
+[
+ {
+  "id": "spx_200w2",
+  "title": "S&P 500 weekly with 200-week MA",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 7000,
+    "label": "~7,000",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: S&P ~17% above its 200WMA; 2018 and 2022 midterm lows were at the 200WMA."
+ }
+]

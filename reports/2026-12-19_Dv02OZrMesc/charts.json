@@ -1,0 +1,15 @@
+[
+ {
+  "id": "btc_cycle",
+  "title": "BTC monthly, log, with 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": true,
+  "caption": "Context for Ben's low-to-low, peak-to-peak and halving-to-halving comparisons across cycles (his charts use ROI overlays that Yahoo cannot draw)."
+ }
+]

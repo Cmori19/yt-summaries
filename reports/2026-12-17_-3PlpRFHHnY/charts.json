@@ -1,0 +1,53 @@
+[
+ {
+  "id": "btc_40k",
+  "title": "BTC daily with 40K and 30-40K range",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "1y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 43000,
+    "label": "~42-43K recording",
+    "kind": "level"
+   },
+   {
+    "price": 40000,
+    "label": "40K must hold ~1 month",
+    "kind": "support"
+   },
+   {
+    "price": 30000,
+    "label": "30K: low end of fallback range",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: needs about a month holding 40K for a durable bounce; otherwise 30-40K (2018-19 analogue)."
+ },
+ {
+  "id": "dxy2",
+  "title": "DXY weekly",
+  "symbol": "DX-Y.NYB",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 106,
+    "label": "106-107 target",
+    "kind": "target"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Ben's year-long DXY target of 106-107 is reached."
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "btc_gold",
+  "title": "BTC / gold ratio",
+  "symbol": "BTC-USD/GC=F",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [],
+  "levels": [
+   {
+    "price": 10,
+    "label": "ratio 10 past bear lows",
+    "kind": "target"
+   },
+   {
+    "price": 17.5,
+    "label": "~17.5 at the panel",
+    "kind": "level"
+   }
+  ],
+  "log": true,
+  "caption": "Ben: ratio ~17.5 vs ~10 at past bottoms; gold usually bottoms before BTC."
+ },
+ {
+  "id": "btc_fair",
+  "title": "BTC weekly with Yusko's fair value and summer targets",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 81500,
+    "label": "Fair value ~81-82K (Yusko)",
+    "kind": "resistance"
+   },
+   {
+    "price": 58000,
+    "label": "~58K at panel",
+    "kind": "level"
+   },
+   {
+    "price": 155000,
+    "label": "140-170K summer",
+    "kind": "target"
+   }
+  ],
+  "log": false,
+  "caption": "Yusko's Metcalfe-law fair value and next-summer target zone."
+ }
+]
