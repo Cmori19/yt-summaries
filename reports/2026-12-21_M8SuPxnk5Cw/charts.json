@@ -1,0 +1,31 @@
+[
+ {
+  "id": "dxy_res",
+  "title": "DXY weekly at 106-107",
+  "symbol": "DX-Y.NYB",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 106,
+    "label": "106",
+    "kind": "resistance"
+   },
+   {
+    "price": 107,
+    "label": "107",
+    "kind": "resistance"
+   },
+   {
+    "price": 100,
+    "label": "~100",
+    "kind": "support"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: DXY hit his 106-107 target; expects a short-term rejection, not a drop below ~100."
+ }
+]
