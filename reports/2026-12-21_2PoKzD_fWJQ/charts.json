@@ -1,0 +1,44 @@
+[
+ {
+  "id": "btc_wk",
+  "title": "BTC weekly vs 200-week MA",
+  "symbol": "BTC-USD",
+  "interval": "1wk",
+  "period": "5y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [
+   {
+    "price": 40000,
+    "label": "~40K approx. reached",
+    "kind": "support"
+   },
+   {
+    "price": 30000,
+    "label": "30K zone low",
+    "kind": "target"
+   },
+   {
+    "price": 53000,
+    "label": "Realized price ~53K",
+    "kind": "resistance"
+   }
+  ],
+  "log": false,
+  "caption": "Ben: BTC has reached roughly 40K, bottom of his 30-40K zone; the realized price (~53K) above is where it spends time below."
+ },
+ {
+  "id": "spx_200w",
+  "title": "S&P 500 weekly vs 200-week MA",
+  "symbol": "^GSPC",
+  "interval": "1wk",
+  "period": "10y",
+  "indicators": [
+   "sma200"
+  ],
+  "levels": [],
+  "log": false,
+  "caption": "Ben's main short-term risk: if the S&P falls toward its 200-week MA (as in 2018 and 2022), BTC likely goes to 30-40K."
+ }
+]

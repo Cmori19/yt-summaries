@@ -26,6 +26,8 @@ as of each video date, not facts. Updated after every analysed video.
 
 - **2026-12-21 DXY Faces Resistance:** DXY hit 106-107 (target hit); expects short-term rejection (speculation), not collapse/below ~100; retry/breakout in 2027 pre-election year; market prices hikes Jan and Mar 2027; CPI 3.68% vs 2.18% Nov 2018; 2022 BTC bottomed after DXY rejection.
 
+- **2026-12-21..25 (new batch; four items are short clips of the long videos):** 21 Dec Capitulation Process (BTC ~45K, -67% from ATH, inside his 66-74% call): 'in the capitulation process', 'considerably softened' need for another low (30-40K zone already ~reached at ~40K); on-chain risk ~0.085 (lows 0.012 2018, ~0.06 2022); if S&P falls to 200WMA over 2-4 wks BTC likely 30-40K, else 40K may suffice; little strength before spring (hike path resolves by April); 2027 guess high Jun-Jul, low Aug-Sep. 22 Dec Excess Liquidity: BTC = 'expression of excess liquidity'; liquidity risk score high since 2022; global net liquidity 24.8T vs 30T; terminal price not hit in 2025 (no alt rotation); 2025 = bigger 2019; durable 5-10y outperformance only when liquidity risk ~0. 24 Dec Night Before Christmas (BTC ~49K): cycle lows historically 21 Nov midterm yr to ~14 Jan pre-halving yr; prior narratives (Nov 2025 super-cycle, Feb 'Jane Street', Q3) were wrong; goal of midterm year = survive. 25 Dec Ghost of Christmas Past (recorded 24 Dec, BTC just <50K): by Christmas of midterm years most losses behind (2018, 2022 low in; 2014 not); 'doesn't pay to be as bearish'; 2018-style -21% from ~51K would sweep prior low; 2027 strength to summer, weakness Aug-Sep.
+
 ## Earlier videos (analysed after the 18 Nov one, chronological)
 - 2026-11-03 Midterms and Markets: regime stats; worst S&P combo = Rep president + Dem Congress (12m avg ~4%); 2018 parallel; BTC Trump-2/Biden-like path means rise from 2027.
 - 2026-11-05 Stock Market Faces Reality: three 2018 parallels (hawkish Fed ~75% Dec hike odds, tariffs, tech/AI regulation) + Iran war; Nasdaq -4% testing July low; "if Nasdaq can, BTC can".
@@ -89,6 +91,13 @@ as of each video date, not facts. Updated after every analysed video.
 | 2026-11-18 | Gold/silver | Keep falling, bottom before BTC | none | n/a | rate-hike expectations | open | gold at 13-month low 13 Nov |
 | 2026-11-18 | Alts | Bleed vs BTC; next alt season starts from a much lower alt/BTC | none | n/a | | open | |
 
+| 2026-12-21 Capitulation Process | BTC | In capitulation; if S&P hits 200WMA then 30-40K, else ~40K may suffice; subdued to spring | 30-40K / 40K | 2-4 wks; to spring | 2018 analogue | open | BTC ~45K 21 Dec; ~$50K 25 Dec (BBN Times) |
+| 2026-12-22 Liquidity | BTC | Durable multi-year outperformance only after liquidity risk ~0 | none | 5-10 yrs | needs stock crisis | open | long-term framework |
+| 2026-12-24 Night Before Xmas | BTC | Cycle low most likely in 21 Nov-14 Jan box | none | to ~14 Jan 2027 | historical | open | BTC ~49K |
+| 2026-12-25 Ghost | BTC | Downside mostly behind by Christmas of midterm yr; less bearish; 2018-type -21% from 51K = ~40K possible | ~40K (hypothetical) | early 2027 | | open | BTC ~$50K 25 Dec |
+| 2026-12-25 Ghost | BTC | 2027 local high Jun-Jul, local low Aug-Sep | none | mid-2027 | pre-halving seasonality | open | |
+| 2026-12-25 Ghost | BTC | 66-74% drawdown call (~43K to ~32-33K) | 43K-32K | end 2026 | | partly met (-67%) | |
+
 ## Key levels
 | Asset | Level | Type | First mentioned | Last mentioned | Why it matters |
 |---|---|---|---|---|---|
@@ -148,6 +157,11 @@ as of each video date, not facts. Updated after every analysed video.
 | On-chain risk | 0.09 (15 Dec) | deeper into 0-0.1 likely over ~1 month |
 | Headline CPI | ~3.7% (vs ~2% Dec 2018) | makes 2026 a worse 2018 |
 
+| Liquidity risk score | high since 2022; ~0 needed (2026-12-22) | falls toward 0 |
+| Global net liquidity | 24.8T vs 30T 2021 (22 Dec) | policy response |
+| Terminal price | not hit 2025 (no alt rotation) | |
+| On-chain risk | ~0.085 (21 Dec) | below ~0.06 |
+
 ## Recurring themes
 - Big IPOs (SpaceX, Anthropic, later OpenAI): surge, then ~50% drop, drain liquidity from crypto; 21st of month has marked BTC local tops since July 2026.
 - 200-week MA is not a guaranteed floor (2015, 2020 went ~30% below); whales usually appear at Q4 lows (absent so far, 14 Nov); capitulation = one bounce then final drop.
@@ -170,3 +184,5 @@ as of each video date, not facts. Updated after every analysed video.
 - 2026-12-03..06: tone moves from 'blueprint for a crash' (3 Dec) to 'start looking for opportunities' (4 Dec) to 'likely cycle low, plan to be a bull in 2027' (5 Dec); low timing now Dec 2026 (earlier: maybe Jan 2027). Whale/volume absence (old reason for caution) has reversed. Gold/silver still key leading indicator. Dec-6 transcripts: 29 Nov-2 Dec are partly Arabic machine translations.
 - 2026-12-11: softer than 5-6 Dec ('likely cycle low'): now 'low Q4 or early Q1', open to continued weakness and retest 40-42K; whale score back to 0.486. 2026-12-12: stock view tied to 2018 (2-3 weeks weakness then recovery early 2027). 2026-12-07 keynote: first time says four-year cycle will eventually break and diminishing returns may fail.
 - 2026-12-15..19: more cautious than 5-6 Dec ('likely cycle low'): now 'weakness through year-end, low unknown', realized-price break described as normally lasting months, 40K must hold ~1 month, 30-40K fallback; still says four-year cycle intact and 2026 is a worse 2018. 19 Dec adds diminishing-returns / 2019 apathetic-top framing. Conference panel (18 Dec): admits he was wrong at the May high, then leaned into Q4 weakness. Speaker views seen (not Ben): McGlone BTC -> $10K, PPI -5% in 2027; Rastani S&P bear to 3,800/3,000, BTC 10-20K; Pizzino multi-year BTC bear 30-50K; Check realized 53K / true market mean 76K; Yusko fair value 81-82K; Saylor $1M+ long term.
+- 2026-12-21..25: further softer: 'considerably softened' on needing a lower low (21 Dec), 'doesn't pay to be as bearish' by Christmas (25 Dec), but still hedged (new low possible, 2018 -21% scenario). Drawdown call 66-74% now ~67% (met). Frames low as a process; spring is when strength expected; narratives (Nov 2025, Feb 'Jane Street', Q3) criticised. 22 Dec adds liquidity thesis.
+- Note: 21, 22, 24, 25 Dec short clips duplicate parts of the long videos.

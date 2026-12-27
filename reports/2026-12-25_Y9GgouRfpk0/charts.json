@@ -1,0 +1,36 @@
+[
+ {
+  "id": "btc_ghost",
+  "title": "BTC daily, 6 months with levels",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 51000,
+    "label": "~51K local high",
+    "kind": "resistance"
+   },
+   {
+    "price": 43000,
+    "label": "66% drawdown ~43K",
+    "kind": "support"
+   },
+   {
+    "price": 32500,
+    "label": "74% drawdown ~32-33K",
+    "kind": "target"
+   },
+   {
+    "price": 40000,
+    "label": "~40K (21% below 51K)",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Ben's 66-74% bear range maps to ~43K to ~32-33K; BTC sits just below $50K."
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "btc_xmas",
+  "title": "BTC daily, last 6 months with 50-day average",
+  "symbol": "BTC-USD",
+  "interval": "1d",
+  "period": "6mo",
+  "indicators": [
+   "sma50"
+  ],
+  "levels": [
+   {
+    "price": 49000,
+    "label": "~49K recording",
+    "kind": "level"
+   }
+  ],
+  "log": false,
+  "caption": "Where BTC trades inside the box (21 Nov-14 Jan) Ben describes; recording price ~49K."
+ }
+]

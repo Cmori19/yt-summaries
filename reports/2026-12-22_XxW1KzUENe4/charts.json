@@ -1,0 +1,24 @@
+[
+ {
+  "id": "btc_gold",
+  "title": "BTC / gold ratio",
+  "symbol": "BTC-USD/GC=F",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [],
+  "levels": [],
+  "log": true,
+  "caption": "Ben: BTC against gold is at its 2017 valuation, a sign of the underperformance he attributes to tight liquidity."
+ },
+ {
+  "id": "btc_spx",
+  "title": "BTC / S&P 500 ratio",
+  "symbol": "BTC-USD/^GSPC",
+  "interval": "1wk",
+  "period": "max",
+  "indicators": [],
+  "levels": [],
+  "log": true,
+  "caption": "Ben: against the S&P, BTC is back at 2018 levels."
+ }
+]
